@@ -9,7 +9,7 @@ MILVUS_URI = "http://34.46.107.62:19530"
 MILVUS_TOKEN = ""
 EMB_MODEL = "gemini-embedding-001"
 
-os.environ["GOOGLE_API_KEY"] = "AIzaSyAvWQeXE0Z_dGLCtxM71bfkzgctHPQyyCQ"
+os.environ["GOOGLE_API_KEY"] = ""
 
 
 def get_embedding_model() -> GoogleGenerativeAIEmbeddings:
