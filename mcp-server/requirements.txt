@@ -1,0 +1,2 @@
+fastmcp
+deep-translator

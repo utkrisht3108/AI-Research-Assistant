@@ -1,0 +1,6 @@
+langchain
+langchain-google-genai
+langchain-milvus
+langchain_text_splitters
+pymilvus
+pypdf
